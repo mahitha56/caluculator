@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Love Compatibility Calculator</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: pink;
+            text-align: center;
+            padding-top: 80px;
+        }
+        input, button {
+            padding: 10px;
+            margin: 10px;
+            width: 200px;
+        }
+        .box {
+            background: white;
+            padding: 30px;
+            width: 350px;
+            margin: auto;
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="box">
+    <h2>❤️ Love Compatibility Calculator ❤️</h2>
+
+    <form method="POST">
+        <input type="text" name="name1" placeholder="Your Name" required><br>
+        <input type="text" name="name2" placeholder="Partner Name" required><br>
+        <button type="submit">Calculate</button>
+    </form>
+
+    {% if score %}
+        <h3>💖 Love Score: {{ score }}%</h3>
+        <p>{{ message }}</p>
+    {% endif %}
+</div>
+
+</body>
+</html>
